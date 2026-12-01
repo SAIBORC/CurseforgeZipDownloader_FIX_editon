@@ -39,7 +39,7 @@ Licensed under GNU AGPLv3.
 1. Install the [.NET 10.0 SDK](https://dotnet.microsoft.com/download).
 2. Open a terminal in the project folder:
    ```cmd
-   cd C:\Users\MACBOOK\Downloads\sss\extracted_source\CurseforgeZipDownloader-master\CurseforgeZipDownloader
+   cd C:\Users\Your-username\Downloads\sss\extracted_source\CurseforgeZipDownloader-master\CurseforgeZipDownloader
    ```
 3. Build:
    ```cmd
