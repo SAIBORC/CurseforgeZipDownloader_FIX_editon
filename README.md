@@ -57,7 +57,7 @@ Licensed under GNU AGPLv3.
 dotnet publish -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true --source https://api.nuget.org/v3/index.json -o ..\..\..\normal
 ```
 
-This produces a single `[CurseforgeZipDownloader.exe](https://github.com/SAIBORC/CurseforgeZipDownloader_FIX_editon/releases/download/last_update/CurseforgeZipDownloader.exe)` (~75 MB) that runs on any Windows 10/11 64-bit machine without installing anything.
+This produces a single https://github.com/SAIBORC/CurseforgeZipDownloader_FIX_editon/releases/download/last_update/CurseforgeZipDownloader.exe) (~75 MB) that runs on any Windows 10/11 64-bit machine without installing anything.
 
 ---
 
