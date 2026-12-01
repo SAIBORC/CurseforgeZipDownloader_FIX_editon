@@ -1,3 +1,7 @@
+Thanks to Miresker (https://github.com/Miresker/CurseforgeZipDownloader) its the one who made this i just fix some bug and i full scan if this has malware or virus or backdoor <img width="256" height="142" alt="image" src="https://github.com/user-attachments/assets/09f92143-5db7-45c3-a61b-51fa48e42d33" /> to the end all full and noting all safe :3
+
+
+
 # CurseforgeZipDownloader
 
 A .NET 10.0 open-source tool that extracts CurseForge modpack `.zip` files and downloads the listed mod `.jar` files from the official CurseForge API, so you can use them in an external launcher.
